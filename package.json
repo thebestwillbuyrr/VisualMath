@@ -1,0 +1,11 @@
+{
+  "name": "visualmath",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "install:all": "pnpm -r install",
+    "dev:mobile": "pnpm --filter @vm/mobile dev",
+    "dev:graphics": "pnpm --filter @vm/graphics dev",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
